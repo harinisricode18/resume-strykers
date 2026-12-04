@@ -1,7 +1,8 @@
-# Harinisri Ramesh — Portfolio
+# Portfolio
 
-A single-page portfolio built for the **Stryker Clinical & MPS Internship Program**
-application. Static HTML/CSS/JS — no build step, no dependencies.
+This is single-page portfolio built for the **Stryker MPS Internship Program**
+application. Static HTML/CSS/JS - no build step, no dependencies, just a front end exposure
+With interactive experience!
 
 ## Project structure
 
